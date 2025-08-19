@@ -17,7 +17,7 @@ import {
 } from '@headlessui/react'
 // Correct import
 import { Bars3Icon, MagnifyingGlassIcon, ShoppingBagIcon, XMarkIcon } from '@heroicons/react/24/outline'
-import images from '../assets/images/images'
+import images from '../../../assets/images/images'
 
 const navigation = {
   categories: [
